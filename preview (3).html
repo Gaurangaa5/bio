@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gaurangaa | Bio</title>
+
+  <style>
+    @font-face {
+      font-family: "AvenirNext";
+      src: url("AvenirNextCyr-Regular.ttf");
+    }
+
+    /* 🌊 Animated background */
+    body {
+      margin: 0;
+      font-family: "AvenirNext", sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #0f172a;
+      background: linear-gradient(135deg, #e0f2fe, #bfdbfe, #93c5fd);
+      background-size: 300% 300%;
+      animation: bgMove 10s ease infinite;
+    }
+
+    @keyframes bgMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    /* 💎 Container */
+    .container {
+      width: 90%;
+      max-width: 650px;
+      background: rgba(255, 255, 255, 0.75);
+      backdrop-filter: blur(12px);
+      border-radius: 20px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      border: 1px solid rgba(255,255,255,0.6);
+    }
+
+    /* ✨ HERO GLOW */
+    .header {
+      text-align: center;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .header::before {
+      content: "";
+      position: absolute;
+      width: 200px;
+      height: 200px;
+      background: radial-gradient(circle, rgba(59,130,246,0.4), transparent 70%);
+      top: -60px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 0;
+      filter: blur(10px);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 32px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .subtitle {
+      color: #2563eb;
+      margin-top: 5px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .section {
+      margin-top: 20px;
+    }
+
+    .section h2 {
+      font-size: 18px;
+      margin-bottom: 8px;
+      color: #2563eb;
+    }
+
+    p {
+      color: #334155;
+      line-height: 1.6;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill {
+      padding: 6px 12px;
+      background: #dbeafe;
+      color: #1e3a8a;
+      border-radius: 12px;
+      font-size: 12px;
+      border: 1px solid #bfdbfe;
+      transition: 0.3s;
+    }
+
+    .skill:hover {
+      transform: scale(1.1);
+      background: #93c5fd;
+      color: #0f172a;
+    }
+
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .github-btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #3b82f6, #60a5fa);
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      box-shadow: 0 0 12px rgba(59,130,246,0.5);
+      transition: 0.3s;
+    }
+
+    .github-btn:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 22px rgba(59,130,246,0.8);
+    }
+
+    .link-btn {
+      display: inline-block;
+      padding: 10px 14px;
+      border-radius: 12px;
+      background: #e0f2fe;
+      color: #1d4ed8;
+      text-decoration: none;
+      border: 1px solid #bfdbfe;
+      transition: 0.3s;
+    }
+
+    .link-btn:hover {
+      background: #bfdbfe;
+      transform: scale(1.05);
+    }
+
+    .footer-tag {
+      margin-top: 25px;
+      text-align: center;
+      font-size: 12px;
+      color: #64748b;
+    }
+
+    /* 📱 MOBILE FIX */
+    @media (max-width: 600px) {
+      h1 {
+        font-size: 26px;
+      }
+
+      .container {
+        padding: 20px;
+      }
+
+      .skill, .link-btn, .github-btn {
+        font-size: 12px;
+        padding: 8px 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <div class="header">
+      <h1>Hi, I’m Gaurangaa 👋</h1>
+      <div class="subtitle">Web Developer</div>
+    </div>
+
+    <div class="section">
+      <h2>About Me</h2>
+      <p>
+        Hi! I'm Gaurangaa. I am 11 years old, and I study in 21K School.
+        I like Firebase and HTML, and I enjoy building cool and complex websites.
+        I also like making useful stuff and experimenting with web development.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill">HTML</div>
+        <div class="skill">Firebase</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Web Design</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Links</h2>
+
+      <div class="links">
+
+        <a class="github-btn" href="https://github.com/Gaurangaa5" target="_blank">
+          🚀 GitHub Profile
+        </a>
+
+        <a class="link-btn" href="https://github.com/Gaurangaa5?tab=repositories" target="_blank">
+          📦 Projects
+        </a>
+
+        <a class="link-btn" href="mailto:gaurangaa25@gmail.com">
+          📧 Contact
+        </a>
+
+      </div>
+    </div>
+
+    <div class="footer-tag">
+      Built by Gaurangaa Viknesh.
+    </div>
+
+  </div>
+</body>
+</html>
